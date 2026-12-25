@@ -1,6 +1,6 @@
 {
-  "name": "ストック",
-  "short_name": "ストック",
+  "name": "Mindcache",
+  "short_name": "Mindcache",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -27,6 +27,6 @@
 - ヘッダ：`x-stash-token: <作ったキー>`
 - 本文（JSON）：`{"text": "<ショートカットの入力>"}`、写真なら `{"image": "<Base64>"}`
 
-ショートカットなしでも `https://quruquruyuki.github.io/stash/?add=<URL>` を開けば保存される。
+ショートカットなしでも `https://quruquruyuki.github.io/Mindcache/?add=<URL>` を開けば保存される。
 
 `config.js` には公開用の publishable キーだけを置く。secret キーや APIキーは絶対に入れない。
